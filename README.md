@@ -703,8 +703,8 @@ n8n-week3-task/
 ---
 
 ## 16. 👤 Author
-
-**Name:** _Your Name Here_
+**Email:** lalmusa42@gmail.com
+**Name:** Muhammad Musa
 **Role:** Intern, CODIORA HOUSE (PRIVATE) LIMITED
 **Task:** Task 26 (Intermediate) – Customer Inquiry Automation, Week 3: Complete Workflow
 
